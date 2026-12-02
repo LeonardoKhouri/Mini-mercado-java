@@ -18,6 +18,14 @@ Colocar em prática os conhecimentos adquiridos durante a disciplina, utilizando
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![CSV](https://img.shields.io/badge/CSV-217346?style=for-the-badge&logoColor=white)
 
+## 👥 Integrantes
+
+| Nome | RA |
+|------|-----|
+| Leonardo Teixeira Khouri | 826198992 |
+| Jorge Henrique Brito Correia da Silva | 826194729 |
+| Diozenildo Oliveira dos Santos Junior | 826195125 |
+
 ## 🚀 Como executar
 
 Clone o repositório e execute os seguintes comandos no terminal:
